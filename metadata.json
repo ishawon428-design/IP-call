@@ -1,0 +1,6 @@
+{
+  "name": "IP CALL",
+  "description": "Production-grade native Android Dual SIM and SIP/VoIP calling dialer with encrypted credential storage, real Telecom integration, RFC 3261 SIP engine, balance provider APIs, and full in-call controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

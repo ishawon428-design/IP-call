@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">IP CALL</string>
+    <string name="app_tagline">Dual SIM &amp; SIP Calling</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_contacts">Contacts</string>
+    <string name="nav_recents">Recents</string>
+    <string name="nav_keypad">Keypad</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- SIP Status -->
+    <string name="status_registered">Registered</string>
+    <string name="status_connecting">Connecting</string>
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_failed">Registration failed</string>
+    <string name="status_disabled">Disabled</string>
+    <string name="balance_unavailable">Balance information unavailable from this provider.</string>
+
+    <!-- Notifications -->
+    <string name="channel_incoming_calls">Incoming Calls</string>
+    <string name="channel_active_calls">Active Calls</string>
+    <string name="channel_sip_status">SIP Registration Status</string>
+    <string name="channel_missed_calls">Missed Calls</string>
+    <string name="action_answer">Answer</string>
+    <string name="action_reject">Reject</string>
+    <string name="action_hangup">End Call</string>
+    <string name="action_mute">Mute</string>
+
+    <!-- Permissions & Notices -->
+    <string name="recording_cellular_restriction">Android OS restrictions prevent universal audio capture on cellular SIM calls. VoIP SIP call recording uses local microphone capture with explicit user consent.</string>
+    <string name="privacy_policy_summary">IP CALL operates local-first. SIP credentials and API tokens are encrypted using the Android Keystore and never written to logs or cloud backups. TLS certificates are always strictly validated.</string>
+</resources>
